@@ -1,15 +1,15 @@
 <script lang="ts">
 	const METRICS: { name: string; value: string; clarifier?: string }[] = [
 		{
-			name: 'Embedded User Sessions',
-			value: '100B+'
+			name: 'Contributed Sessions',
+			value: '190B+'
 		},
 		{
 			name: 'Community Members',
 			value: '130k'
 		},
 		{
-			name: 'Full-time Experience',
+			name: 'Full-time',
 			value: '4yr'
 		}
 	];
@@ -28,6 +28,6 @@
 		{/each}
 	</div>
 	<p class="mt-0 mb-2 text-center text-sm whitespace-nowrap text-base-content/60">
-		across my softwares*
+		across my involvements*
 	</p>
 </div>

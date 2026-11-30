@@ -36,8 +36,8 @@
 	<link rel="icon" href={favicon} />
 	<title>Ava Lynch — Avafe</title>
 	<meta property="og:title" content="Ava Lynch — Avafe" />
-	<meta property="og:description" content="E2E Software Engineer • 100B Sessions" />
-	<meta property="og:image" content="https://avafe.me/img/og-image.png" />
+	<meta property="og:description" content="i do the beep boop  ( • ᴗ - )&#10;&#10;HD Admin, Avalog, Loneka, etc&#10;190B+ contributed sessions" />
+	<meta property="og:image" content="https://avafe.me/img/og-image.jpg" />
 </svelte:head>
 
 <div class="flex w-full flex-col items-center">
