@@ -1,22 +1,22 @@
 ---
 title: Kitty Dash
-description: "Platformer game where you play as a cat"
+description: "Catty platformer game"
 date: 2023-10-03
 href: https://www.roblox.com/games/14958801951
 type: Game
 role: Creator
 independent: true
 icon: /img/projects/kitty-dash.png
-priority: 7
+priority: 6
 categories:
-- roblox
-- game
-keyMetric: "4M Sessions"
+    - roblox
+    - game
+keyMetric: "4M Player Sessions"
 metrics:
-- name: Total Sessions
-  value: 4.4M
-- name: Total Hours
-  value: 473k
-- name: Favorites
-  value: 22k
+    - name: Total Sessions
+      value: 4.4M
+    - name: Total Hours
+      value: 473k
+    - name: Favorites
+      value: 22k
 ---

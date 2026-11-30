@@ -1,23 +1,23 @@
 ---
 title: OnyxUI
-description: "Quick, customizable components for Fusion"
+description: "Themeable components for Fusion"
 date: 2024-2-19
 type: Library
-role: Creator
+role: Author
 independent: true
 href: https://github.com/loneka/onyx-ui/
 icon: "/img/projects/onyx-ui.png"
-priority: 1
-keyMetric: "100B Sessions"
+priority: 3
+keyMetric: "100B Embedded Sessions"
 metrics:
-- name: Embedded User Sessions
-  value: 100B
-- name: Peak Sessions / Day
-  value: 1B
-- name: Components
-  value: 27
+    - name: Embedded User Sessions
+      value: 100B
+    - name: Peak Sessions / Day
+      value: 1B
+    - name: Components
+      value: 27
 categories:
-- roblox
-- library
-- fusion
+    - roblox
+    - library
+    - fusion
 ---

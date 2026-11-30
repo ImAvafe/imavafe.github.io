@@ -22,13 +22,11 @@
 <div>
 	<h1 class="[&]:mt-0">Work</h1>
 
+	<p>Ranked by favoritism.</p>
+
 	<Metrics />
 
 	<br />
-
-	<h1>Portfolio</h1>
-
-	<p>Ranked by favoritism.</p>
 
 	<section>
 		<ul class="flex list-none flex-col gap-2 p-0">
@@ -37,15 +35,11 @@
 					<Article
 						title={`${project.title}`}
 						description={project.description}
-						date={project.date}
 						icon={project.icon}
-						href={`/work/${project.slug}`}
+						href={project.href ?? `/work/${project.slug}`}
+						newTab={!!project.href}
 						markers={[
 							project.role,
-							new Date(project.date).toLocaleDateString('en-US', {
-								year: 'numeric',
-								month: 'short'
-							}),
 							project.keyMetric
 						]}
 					/>

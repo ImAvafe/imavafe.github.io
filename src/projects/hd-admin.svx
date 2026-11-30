@@ -1,23 +1,23 @@
 ---
 title: HD Admin
-description: "Gaming's #1 administrative monetization utility"
+description: "Roblox's top administrative system"
 date: 2025-2-1
 href: https://hdadmin.com/
 type: Applet
-role: Principal Frontend Engineer
+role: Frontend Lead
 icon: /img/projects/hd-admin.png
-priority: 2
+priority: 1
 categories:
-  - roblox
-  - fusion
-  - onyx-ui
-  - ui-ux
-keyMetric: "25M CCU"
+    - roblox
+    - fusion
+    - onyx-ui
+    - ui-ux
+keyMetric: "190B User Sessions"
 metrics:
-  - name: Total User Sessions
-    value: 100B
-  - name: Peak Concurrent Sessions
-    value: 25M
-  - name: Satisfaction
-    value: 93%
+    - name: Total User Sessions
+      value: 100B
+    - name: Peak Concurrent Sessions
+      value: 25M
+    - name: Satisfaction
+      value: 93%
 ---

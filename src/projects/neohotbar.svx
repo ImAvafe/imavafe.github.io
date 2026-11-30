@@ -1,15 +1,15 @@
 ---
 title: NeoHotbar
-description: "Modern, customizable hotbar for Roblox"
+description: "Replacement hotbar for Roblox"
 date: 2022-09-20
 href: https://loneka.com/neohotbar/
 type: Tool
-role: Creator
+role: Author
 independent: true
 icon: /img/projects/neohotbar.png
-priority: 6
+priority: 7
 categories:
-- roblox
-- tool
-- ui/ux
+    - roblox
+    - tool
+    - ui/ux
 ---

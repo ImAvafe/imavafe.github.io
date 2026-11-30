@@ -4,45 +4,46 @@
 	export let icon: string;
 	export let href: string;
 	export let markers: string[];
+	export let newTab = false;
 </script>
 
-<a {href} class="not-prose no-underline">
+<a
+	{href}
+	target={newTab ? '_blank' : undefined}
+	rel={newTab ? 'noopener noreferrer' : undefined}
+	class="not-prose no-underline"
+>
 	<div
-		class="card flex flex-row gap-6 p-4 outline-1 outline-border transition-all hover:outline-2 hover:outline-primary"
+		class="card flex flex-row gap-4 outline-1 outline-border transition-all hover:outline-2 hover:outline-primary sm:gap-6 sm:p-4"
 	>
 		<img
 			src={icon}
 			alt="Article icon."
-			class="icon aspect-square max-h-24 max-w-24 sm:max-h-32 sm:max-w-32"
+			class="icon w-24 shrink-0 self-stretch object-cover sm:aspect-square sm:max-h-32 sm:w-32 sm:self-start"
 		/>
-		<div class="flex flex-col flex-wrap gap-1">
-			<span class="text-[22px] font-bold">{title}</span>
-			<p class="flex-1 leading-6">{description}</p>
-			<ul class="flex flex-row flex-wrap">
-				{#each markers as marker, index (index)}
-					<li class="inline-block"><p class="leading-4 font-medium">{marker}</p></li>
-					{#if index < markers.length - 1}
-						<span class="mr-2 ml-2 leading-4">&#8226;</span>
-					{/if}
-				{/each}
-			</ul>
+		<div class="flex min-w-0 flex-col gap-1 py-4 pr-3 sm:p-0">
+			<span class="text-[22px] leading-7 font-bold">{title}</span>
+			<p class="leading-6 sm:flex-1">{description}</p>
+			<p class="leading-5 font-medium">{markers.filter(Boolean).join(' • ')}</p>
 		</div>
 	</div>
 </a>
 
 <style>
-	.icon {
-		--s: 25px; /* the size on the corner */
-		--t: 1px; /* the thickness of the border */
-		--g: 6px; /* the gap between the border and image */
+	@media (min-width: 640px) {
+		.icon {
+			--s: 25px; /* the size on the corner */
+			--t: 1px; /* the thickness of the border */
+			--g: 6px; /* the gap between the border and image */
 
-		padding: calc(var(--g) + var(--t));
-		outline: var(--t) solid var(--color-border); /* the color here */
-		outline-offset: calc(-1 * var(--t));
-		mask:
-			conic-gradient(at var(--s) var(--s), #0000 75%, #000 0) 0 0 / calc(100% - var(--s))
-				calc(100% - var(--s)),
-			conic-gradient(#000 0 0) content-box;
-		transition: 0.4s;
+			padding: calc(var(--g) + var(--t));
+			outline: var(--t) solid var(--color-border); /* the color here */
+			outline-offset: calc(-1 * var(--t));
+			mask:
+				conic-gradient(at var(--s) var(--s), #0000 75%, #000 0) 0 0 / calc(100% - var(--s))
+					calc(100% - var(--s)),
+				conic-gradient(#000 0 0) content-box;
+			transition: 0.4s;
+		}
 	}
 </style>

@@ -1,25 +1,25 @@
 ---
 title: Avalog
-description: "The premium avatar catalog editor"
+description: "Roblox's top avatar shopping integration"
 date: 2024-11-26
 href: https://loneka.com/avalog
 type: Applet
-role: Creator
+role: Founder
 independent: true
 icon: /img/projects/avalog.png
-priority: 3
+priority: 2
 categories:
-- roblox
-- tool
-- ui/ux
-- commerce
-keyMetric: "4x Revenue"
+    - roblox
+    - tool
+    - ui/ux
+    - commerce
+keyMetric: "300k Item Sales"
 metrics:
-- name: User Sessions
-  value: 1B
-- name: Post-adoption Revenue
-  value: 4x
-  clarifier: up to*
-- name: Satisfaction Rate
-  value: 94%
+    - name: User Sessions
+      value: 1B
+    - name: Post-adoption Revenue
+      value: 4x
+      clarifier: up to*
+    - name: Satisfaction Rate
+      value: 94%
 ---

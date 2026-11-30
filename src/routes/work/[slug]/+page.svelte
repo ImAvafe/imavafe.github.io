@@ -20,10 +20,6 @@
 			href="#"
 			markers={[
 				data.meta.role,
-				new Date(data.meta.date).toLocaleDateString('en-US', {
-					year: 'numeric',
-					month: 'short'
-				}),
 				data.meta.type
 				// (data.meta.categories || []).toString().replaceAll(',', ', ')
 			]}

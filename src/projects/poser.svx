@@ -7,16 +7,16 @@ href: https://www.roblox.com/games/12716101148/
 role: Creator
 independent: true
 icon: "/img/projects/poser.png"
-priority: 5
+priority: 4
 categories:
-- roblox
-- game
-keyMetric: "41M Sessions"
+    - roblox
+    - game
+keyMetric: "46M Player Sessions"
 metrics:
-- name: Total Sessions
-  value: 41M
-- name: Total Hours
-  value: 27M
-- name: Favorites
-  value: 112k
+    - name: Total Sessions
+      value: 41M
+    - name: Total Hours
+      value: 27M
+    - name: Favorites
+      value: 112k
 ---
