@@ -22,39 +22,9 @@
 <div>
 	<h1 class="[&]:mt-0">Work</h1>
 
-	<br />
-
-	<div class="outline-1 outline-border outline-dashed">
-		<Metrics />
-
-		<div class="overflow-x-auto p-6 pb-0">
-			<table class="table mt-0">
-				<thead>
-					<tr>
-						<th>Role</th>
-						<th>Company</th>
-						<th>Date</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr class="border-b-border">
-						<td>Principal Frontend Engineer</td>
-						<td>HD Admin</td>
-						<td>Feb 2025 — Jan 2026</td>
-					</tr>
-					<tr class="border-b-border">
-						<td>Founder & Software Engineer</td>
-						<td>Loneka</td>
-						<td>Nov 2022 — Present</td>
-					</tr>
-				</tbody>
-			</table>
-		</div>
-	</div>
+	<Metrics />
 
 	<br />
-
-	<div class="divider"></div>
 
 	<h1>Portfolio</h1>
 

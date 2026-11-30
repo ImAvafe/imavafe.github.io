@@ -9,7 +9,7 @@
 			value: '130k'
 		},
 		{
-			name: 'Employed Experience',
+			name: 'Full-time Experience',
 			value: '4yr'
 		}
 	];
@@ -28,6 +28,6 @@
 		{/each}
 	</div>
 	<p class="mt-0 mb-2 text-center text-sm whitespace-nowrap text-base-content/60">
-		across my products*
+		across my softwares*
 	</p>
 </div>

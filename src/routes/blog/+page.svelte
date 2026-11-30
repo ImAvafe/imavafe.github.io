@@ -15,8 +15,7 @@
 
 	<p>
 		Subscribe via
-		<a href="/rss.xml">RSS</a>, <a href="https://avafe.substack.com/subscribe">Email</a>, or follow
-		me <a href="/links">elsewhere</a>.
+		<a href="/rss.xml">RSS</a> or <a href="https://avafe.substack.com/subscribe">Email</a>. Or follow me on Twitter for a tasteful dose of schizophrenia.
 	</p>
 
 	<section>

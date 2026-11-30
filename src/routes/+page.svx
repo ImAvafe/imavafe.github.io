@@ -147,17 +147,17 @@
 <title>Ava Lynch — Avafe</title>
 </svelte:head>
 
-<h1 class="[&]:mt-0">Hi, I'm Ava! 👋</h1>
+<h1 class="[&]:mt-0">Hi, I'm Ava!</h1>
 
 I'm a game developer and design engineer. I've founded [Loneka](https://loneka.com), producing leading game development tools; led the frontend for [HD Admin](/work/hd-admin); and created numerous indie games over the years.
 
 I'm often tinkering, mostly in game and app development. I prefer opinionated tools, as they tend to be more efficient to work with despite lesser ecosystems. I also enjoy thinking about how design shapes aspects of the world at large.
 
-Outside of work, I love spending time outdoors, reading, and going out to events with friends! I can never decide between coffee and tea... ☕🍵🧋
+I love walking and biking outdoors, reading abstract philosophy, and going out to events. I'm perpetually addicted to traveling.. I may be passing through your region!
 
 <div class="divider"></div>
 
-# Snapshot 📸
+# Snapshot
 
 <Metrics />
 
@@ -172,10 +172,9 @@ Outside of work, I love spending time outdoors, reading, and going out to events
 <a href="/work" aria-label="See more" class="btn w-full btn-lg">See more</a>
 
 <br />
-<br />
 
 <div class="divider"></div>
 
-# Want to talk? 💬
+# Want to talk?
 
 Feel free to [contact me](/links)! I try to respond to everything, including technical chat, offers, and general inquiries.
