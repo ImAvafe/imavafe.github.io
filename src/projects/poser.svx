@@ -7,7 +7,7 @@ href: https://www.roblox.com/games/12716101148/
 role: Creator
 independent: true
 icon: "/img/projects/poser.png"
-priority: 4
+priority: 5
 categories:
     - roblox
     - game

@@ -7,7 +7,7 @@ type: Tool
 role: Author
 independent: true
 icon: /img/projects/neohotbar.png
-priority: 7
+priority: 8
 categories:
     - roblox
     - tool

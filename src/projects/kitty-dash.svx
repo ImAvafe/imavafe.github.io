@@ -7,7 +7,7 @@ type: Game
 role: Creator
 independent: true
 icon: /img/projects/kitty-dash.png
-priority: 6
+priority: 7
 categories:
     - roblox
     - game

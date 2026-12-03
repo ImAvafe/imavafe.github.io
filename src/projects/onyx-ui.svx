@@ -7,7 +7,7 @@ role: Author
 independent: true
 href: https://github.com/loneka/onyx-ui/
 icon: "/img/projects/onyx-ui.png"
-priority: 3
+priority: 4
 keyMetric: "190B Embedded Sessions"
 metrics:
     - name: Embedded User Sessions
