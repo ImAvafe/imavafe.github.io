@@ -6,7 +6,7 @@ href: https://uwgamedevclub.itch.io/
 type: Organization
 role: Executive
 icon: /img/projects/uw-gdc.png
-priority: 6
+priority: 7
 keyMetric: "#1 in Ontario"
 metrics:
     - name: In Canada

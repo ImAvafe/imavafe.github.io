@@ -1,0 +1,13 @@
+---
+title: Gitty
+description: "Project management for your GitHub repositories"
+date: 2026-10-26
+type: App
+role: Author
+independent: true
+href: https://github.com/ImAvafe/gitty
+icon: /img/projects/gitty.svg
+priority: 4
+categories:
+    - tool
+---

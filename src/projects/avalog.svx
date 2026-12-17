@@ -2,7 +2,7 @@
 title: Avalog
 description: "Roblox's top avatar shopping integration"
 date: 2024-11-26
-href: https://loneka.com/avalog
+href: https://getavalog.com/
 type: Applet
 role: Founder
 independent: true
